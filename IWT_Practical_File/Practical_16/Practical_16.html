@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Creative Learning Hub</title>
+ <style>
+   body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background-color: #f4f1fa;
+       color: #333;
+   }
+   header {
+       background-color: #493267;
+       color: white;
+       text-align: center;
+       padding: 30px;
+   }
+   .container {
+       width: 75%;
+       margin: 30px auto;
+       background-color: white;
+       padding: 25px;
+       border-radius: 10px;
+   }
+   h2 {
+       color: #493267;
+   }
+/* Pseudo-element ::before */
+h2::before {
+    content: "✦ ";
+    color: #e69b32;
+}
+/* Pseudo-element ::after */
+h2::after {
+    content: " ✦";
+    color: #e69b32;
+}
+.course {
+    background-color: #eee8f8;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #493267;
+}
+/* Pseudo-class :hover */
+.course:hover {
+    background-color: #dcd0ef;
+    transform: translateX(8px);
+}
+/* Pseudo-class :first-child */
+.course:first-child {
+    border-left-color: orange;
+}
+/* Pseudo-class :nth-child() */
+.course:nth-child(2) {
+    background-color: #e5f3ee;
+}
+/* Pseudo-class :focus */
+input:focus {
+    outline: 2px solid #493267;
+        background-color: #f4efff;
+   }
+   /* Pseudo-class :hover on button */
+   button:hover {
+        background-color: #e69b32;
+        cursor: pointer;
+   }
+   button {
+        background-color: #493267;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+   }
+   /* Pseudo-element ::after */
+   .note::after {
+        content: " ✓";
+        color: green;
+        font-weight: bold;
+   }
+   footer {
+        text-align: center;
+        background-color: #493267;
+       color: white;
+        padding: 15px;
+   }
+ </style>
+</head>
+<body>
+ <header>
+   <h1>Creative Learning Hub</h1>
+   <p>Explore New Skills and Knowledge</p>
+  </header>
+  <div class="container">
+    <h2>Our Popular Courses</h2>
+    <div class="course">
+      <h3>Web Development</h3>
+      <p>Learn HTML and CSS to create modern websites.</p>
+    </div>
+    <div class="course">
+      <h3>Graphic Designing</h3>
+      <p>Explore creativity through digital design.</p>
+    </div>
+    <div class="course">
+      <h3>Programming</h3>
+      <p>Develop logical thinking and coding skills.</p>
+    </div>
+    <h2>Join Our Learning Community</h2>
+    <p class="note">Registration is open for new students</p>
+    <input type="text" placeholder="Enter your name">
+    <br><br>
+    <button>Register Now</button>
+  </div>
+  <footer>
+    <p>© 2026 Creative Learning Hub</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses
+using Browser Developer Tools
+Theory:
+Client–Server Architecture is a network model in which two main components, a client
+and a server, communicate with each other to exchange information.
+A Client is a device or application that requests services or information from a server. A
+web browser such as Google Chrome, Mozilla Firefox, or Microsoft Edge acts as a
+client.
+A Server is a computer or software application that receives requests from clients,
+processes them, and sends the required responses.
+Working of Client–Server Architecture:
+   1. The user enters a website address in the web browser.
+   2. The browser sends an HTTP request to the web server.
+   3. The server receives and processes the request.
+   4. The server sends an HTTP response containing the requested information.
+   5. The browser displays the webpage to the user.
+       HTTP Request:
+       An HTTP request is a message sent by a client to a server to request a resource or
+       perform an operation.
+      GET – Retrieves information from a server.
+      POST – Sends data to a server.
+      PUT – Updates or replaces a resource.
+      DELETE – Deletes a resource.
+       HTTP Response:
+       An HTTP response is the message sent by the server back to the client after
+       processing a request.
+      200 OK – Request was successful.
+      301 Moved Permanently – Resource has been permanently moved.
+      404 Not Found – Requested resource was not found.
+      500 Internal Server Error – An error occurred on the server.
+       Procedure:
+
+1.   Open Google Chrome or any other web browser.
+2.   Enter a website address, such as https://example.com.
+3.   Right-click on the webpage and select Inspect.
+4.   Open the Network tab in Developer Tools.
+5.   Reload the webpage to capture network requests.
+6.   Click on any request to view its details.
+7.   Observe the Headers, Payload, Preview, and Response sections.
+8.   Identify the request method, status code, URL, and response information.
+     Observation:
+     Using Browser Developer Tools, we can observe the communication between a client
+     and a server.
+     The Network tab displays different HTTP requests made by the browser. By selecting
+     a request, we can examine its request headers, response headers, status code, and
+     other details.
+     Output Screenshot:
